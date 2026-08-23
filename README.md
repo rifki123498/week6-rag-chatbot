@@ -51,3 +51,19 @@ Claude
 Grounded answer + citations
         ↓
 /sources shows source + chunk + score
+
+## Submission Summary
+
+Week 6 RAG chatbot completed with:
+
+- 20-document PE due diligence corpus
+- Structural chunking with overlap
+- 114 indexed chunks
+- Stable IDs with idempotent Qdrant upsert
+- Chunk-level semantic retrieval
+- Claude-based grounded generation
+- Numbered citations mapped to source + chunk
+- `/sources` inspection command
+- 5 verified cited Q&As
+- 2 verified refusal cases
+- 6+ meaningful commits
